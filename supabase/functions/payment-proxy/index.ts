@@ -6,7 +6,7 @@ const corsHeaders = {
   "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Client-Info, Apikey",
 };
 
-const PAYMENT_API_BASE = "https://payment-api-production-aa2b.up.railway.app";
+const PAYMENT_API_BASE = "https://payment-api-production-ea97.up.railway.app";
 
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") {
